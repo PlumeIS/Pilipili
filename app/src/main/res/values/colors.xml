@@ -1,0 +1,16 @@
+<resources>
+    <color name="page">#F4F7F7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#172324</color>
+    <color name="muted">#526465</color>
+    <color name="line">#DFE8E7</color>
+    <color name="accent">#006B68</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="mint">#D1F2ED</color>
+    <color name="mint_ink">#004D49</color>
+    <color name="lilac">#EFE8FF</color>
+    <color name="purple">#6748A1</color>
+    <color name="art">#9AE2D7</color>
+    <color name="art_2">#B8EBE1</color>
+    <color name="dimmed">#637574</color>
+</resources>

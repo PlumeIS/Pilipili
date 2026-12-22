@@ -1,0 +1,20 @@
+<resources>
+    <attr name="diagnosticsButtonStyle" format="reference" />
+    <style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="diagnosticsButtonStyle">@style/Widget.Material3.Button.TextButton.Icon</item>
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryContainer">@color/mint</item>
+        <item name="colorOnPrimaryContainer">@color/mint_ink</item>
+        <item name="colorSecondaryContainer">@color/lilac</item>
+        <item name="colorOnSecondaryContainer">@color/purple</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOnSurfaceVariant">@color/muted</item>
+        <item name="colorOutline">@color/dimmed</item>
+        <item name="colorOutlineVariant">@color/line</item>
+        <item name="android:windowBackground">@color/page</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

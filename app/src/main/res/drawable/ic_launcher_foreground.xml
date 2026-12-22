@@ -1,0 +1,5 @@
+<!-- Preserve the original 148:144 illustration inside the square adaptive icon. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/mascot"
+    android:insetLeft="15%" android:insetRight="15%"
+    android:insetTop="16%" android:insetBottom="16%" />
