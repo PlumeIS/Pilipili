@@ -4,13 +4,11 @@
 
 | 项目 | 值 |
 | --- | --- |
-| 原始文件 | `哔哩哔哩_3.20.4.apks` |
 | 包名 | `com.bilibili.app.in` |
 | versionName / versionCode | `3.20.4` / `8230800` |
-| APKS SHA-256 | `345c1e16c93f9620d15eb5f72a554b75e135fda5163d7b36b22d2370a3bf8d55` |
 | base.apk SHA-256 | `64ef1ddd5ed849d045483a6d2ab513404fd909114402563e5f1d9a1d0365fda0` |
 
-APKS 中包含基础 APK、arm64、屏幕密度和语言分包。分析过程只读样本，工作文件位于被忽略的 `.analysis`。JADX 1.5.6 全量反编译存在错误，因此对关键类单独提取，并用原始 DEX 声明复核方法签名；不能直接使用 JADX 从 Kotlin 元数据恢复的可读方法名。
+以下签名基于基础 APK。JADX 1.5.6 全量反编译存在错误，因此对关键类单独提取，并用原始 DEX 声明复核方法签名；不能直接使用 JADX 从 Kotlin 元数据恢复的可读方法名。
 
 ## 人像防遮挡
 
@@ -40,7 +38,7 @@ APKS 中包含基础 APK、arm64、屏幕密度和语言分包。分析过程只
 - 两代 `LiveRechargeDialog`，方法 `Hx` / `Mx`。其中 `Hx` 从父类继承，因此挂钩回调必须额外检查 `dialogType.isInstance(receiver)`，否则会影响同父类的其他弹窗。
 - 已定位网页路由仅匹配 `live.bilibili.com/p/html/live-app-store/index.html` 且 fragment 以 `/bpToGold` 开头。
 
-采用用户允许的“屏蔽金额选择界面”方向。未替换支付 SDK、伪造支付结果、绕过计费或发起任何交易。未覆盖的充值入口仍可能打开原页面，见真机验收清单。
+模块仅拦截充值界面。未替换支付 SDK、伪造支付结果、绕过计费或发起任何交易。未覆盖的充值入口仍可能打开原页面，见真机验收清单。
 
 ## 评论
 

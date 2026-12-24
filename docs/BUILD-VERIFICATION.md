@@ -2,7 +2,7 @@
 
 ## 0.2.1 小电视图标
 
-调试构建及 APK v2 签名验证通过。应用模块 Lint 检查有 0 个错误、3 个与图标无关的警告。在 Android 17（API 37）模拟器的[应用列表](screenshots/launcher.png)中确认圆形图标完整显示小电视。尚未在 ColorOS 真机上验证主题图标。
+调试构建及 APK v2 签名验证通过。应用模块 Lint 检查有 0 个错误、3 个与图标无关的警告。在 Android 17（API 37）模拟器的[应用列表](screenshots/launcher.png)中确认圆形图标完整显示小电视。主题图标尚待真机验证。
 
 调试包 `app/build/outputs/apk/debug/app-debug.apk` 的 SHA-256 为 `1ccca9bcbc9549e2fce7995b1b64e76f3c20019048bd9e2acdf3ded8b1c4e1f7`。
 
@@ -53,6 +53,6 @@ SHA-256：`d6dc9f65cda09b78c4cb400d185bae690c77900a506b5d26c56d9fd94e454bf6`
 
 ### 尚未验证
 
-ADB 检查时未连接设备。没有执行实际安装、LSPosed 注入、播放器视觉测试、菜单点击测试或支付操作。
+没有执行实际安装、LSPosed 注入、播放器视觉测试、菜单点击测试或支付操作。
 
 方法签名匹配证明关键挂钩目标存在，不证明回调一定命中；单元测试证明过滤算法在测试消息上的行为，不替代目标客户端的渲染和分页验收。请按 [TESTING.md](TESTING.md) 完成目标手机上的验证。
